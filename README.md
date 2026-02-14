@@ -20,7 +20,7 @@ A production-ready chat application powered by **Google Gemini AI**, built with 
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/<YOUR_USERNAME>/gemini-api.git
+git clone https://github.com/akajammythakkar/gemini-api.git
 cd gemini-api
 pip install -r requirements.txt
 ```
@@ -59,8 +59,8 @@ docker run -p 8080:8080 -e GEMINI_API_KEY=your-key gemini-api
 ### Pull from DockerHub
 
 ```bash
-docker pull <YOUR_DOCKERHUB_USERNAME>/gemini-api:latest
-docker run -p 8080:8080 -e GEMINI_API_KEY=your-key <YOUR_DOCKERHUB_USERNAME>/gemini-api:latest
+docker pull akajammythakkar/gemini-api:latest
+docker run -p 8080:8080 -e GEMINI_API_KEY=your-key akajammythakkar/gemini-api:latest
 ```
 
 ---
@@ -84,7 +84,7 @@ Or deploy the DockerHub image directly:
 
 ```bash
 gcloud run deploy gemini-api \
-  --image docker.io/<YOUR_DOCKERHUB_USERNAME>/gemini-api:latest \
+  --image docker.io/akajammythakkar/gemini-api:latest \
   --platform managed \
   --region us-central1 \
   --allow-unauthenticated \
